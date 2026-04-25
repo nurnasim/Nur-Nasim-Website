@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="I help brands, creators, and founders turn ideas into scalable growth through design, strategy, and AI. Head of Marketing at Divinely. Based in Dhaka.">
+    <meta name="author" content="Nur Nasim">
+    <meta property="og:title" content="Nur Nasim — AI Specialist, Creative Consultant & Marketer">
+    <meta property="og:description" content="I help brands, creators, and founders turn ideas into scalable growth through design, strategy, and AI.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nurnasim.com">
+    <title>Nur Nasim — AI Specialist, Creative Consultant & Marketer</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;0,800;1,400;1,500&family=Manrope:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Soft background gradient -->
+    <div class="bg-gradient"></div>
+    
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-mark">
+                    <span class="dot-1"></span>
+                    <span class="dot-2"></span>
+                    <span class="dot-3"></span>
+                </span>
+                <span class="logo-text">nur nasim</span>
+            </a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#expertise">Expertise</a>
+                <a href="#journey">Journey</a>
+                <a href="#connect" class="nav-cta">
+                    <span>Book a call</span>
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </div>
+            <button class="nav-menu" aria-label="Menu">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-eyebrow">
+                    <span class="pulse-dot"></span>
+                    <span>Available for new projects</span>
+                </div>
+                <h1 class="hero-headline">
+                    <span class="line-wrap"><span class="line">Hi, I'm</span></span>
+                    <span class="line-wrap"><span class="line"><span class="serif italic">Nur</span> <span class="gradient-text">Nasim</span></span></span>
+                </h1>
+                <p class="hero-subheadline">
+                    AI Specialist<span class="separator">·</span>Creative Consultant<span class="separator">·</span>Head of Marketing
+                </p>
+                <p class="hero-description">
+                    I help brands, creators, and founders turn ideas into <em>scalable growth</em> — through design, strategy, and AI that actually moves the needle.
+                </p>
+                <div class="hero-cta-group">
+                    <a href="#connect" class="btn-primary">
+                        <span>Book a meeting</span>
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="#expertise" class="btn-secondary">
+                        <span>See what I do</span>
+                    </a>
+                </div>
+                
+                <!-- Trust indicators -->
+                <div class="trust-row">
+                    <div class="trust-label">Trusted by</div>
+                    <div class="trust-items">
+                        <span>Divinely</span>
+                        <span class="dot">·</span>
+                        <span>Connekt Studio</span>
+                        <span class="dot">·</span>
+                        <span>Crossroad Initiative</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="halo-container">
+                    <!-- Glowing arc trail (SVG) -->
+                    <svg class="halo-arc" viewBox="0 0 600 500" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+                        <defs>
+                            <linearGradient id="arcGradient" x1="0%" y1="50%" x2="100%" y2="50%">
+                                <stop offset="0%" stop-color="#FBA94C" stop-opacity="0"/>
+                                <stop offset="15%" stop-color="#F59E0B" stop-opacity="0.8"/>
+                                <stop offset="50%" stop-color="#FCD34D" stop-opacity="1"/>
+                                <stop offset="85%" stop-color="#F59E0B" stop-opacity="0.8"/>
+                                <stop offset="100%" stop-color="#FBA94C" stop-opacity="0"/>
+                            </linearGradient>
+                            <linearGradient id="arcGradientBlur" x1="0%" y1="50%" x2="100%" y2="50%">
+                                <stop offset="0%" stop-color="#FBA94C" stop-opacity="0"/>
+                                <stop offset="50%" stop-color="#FCD34D" stop-opacity="0.5"/>
+                                <stop offset="100%" stop-color="#FBA94C" stop-opacity="0"/>
+                            </linearGradient>
+                            <filter id="glow">
+                                <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+                                <feMerge>
+                                    <feMergeNode in="coloredBlur"/>
+                                    <feMergeNode in="SourceGraphic"/>
+                                </feMerge>
+                            </filter>
+                        </defs>
+                        <!-- Outer blurred arc for glow -->
+                        <path class="halo-path-glow" d="M 60 280 Q 300 20, 540 280" stroke="url(#arcGradientBlur)" stroke-width="12" fill="none" filter="url(#glow)" opacity="0.6"/>
+                        <!-- Main arc -->
+                        <path class="halo-path" d="M 60 280 Q 300 20, 540 280" stroke="url(#arcGradient)" stroke-width="2" fill="none" filter="url(#glow)"/>
+                        <!-- Animated dashes flowing along arc -->
+                        <path class="halo-path-dashed" d="M 60 280 Q 300 20, 540 280" stroke="#FCD34D" stroke-width="1.5" fill="none" stroke-dasharray="2 8" opacity="0.9"/>
+                    </svg>
+                    
+                    <!-- Tool icons positioned along the arc -->
+                    <div class="halo-tools">
+                        <div class="halo-tool" style="--pos: 0">
+                            <div class="halo-icon ai-icon">
+                                <span class="icon-letters">Ai</span>
+                            </div>
+                            <span class="halo-label">Illustrator</span>
+                        </div>
+                        <div class="halo-tool" style="--pos: 1">
+                            <div class="halo-icon perplexity-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 2L14 8H20L15 12L17 19L12 15L7 19L9 12L4 8H10L12 2Z" fill="#ffffff" stroke="#1FB8CD" stroke-width="0.5"/>
+                                </svg>
+                            </div>
+                            <span class="halo-label">Perplexity</span>
+                        </div>
+                        <div class="halo-tool" style="--pos: 2">
+                            <div class="halo-icon gemini-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="geminiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#4285F4"/>
+                                            <stop offset="50%" stop-color="#9B72CB"/>
+                                            <stop offset="100%" stop-color="#D96570"/>
+                                        </linearGradient>
+                                    </defs>
+                                    <path d="M12 2C12 6.5 7.5 11 3 11C7.5 11 12 15.5 12 20C12 15.5 16.5 11 21 11C16.5 11 12 6.5 12 2Z" fill="url(#geminiGrad)"/>
+                                </svg>
+                            </div>
+                            <span class="halo-label">Gemini</span>
+                        </div>
+                        <div class="halo-tool" style="--pos: 3">
+                            <div class="halo-icon chatgpt-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M22.3 9.6C22.6 8.6 22.6 7.6 22.3 6.6C21.9 5.6 21.2 4.7 20.3 4.1C19.4 3.5 18.3 3.2 17.3 3.3C16.6 2.5 15.7 1.9 14.7 1.6C13.7 1.3 12.6 1.3 11.6 1.5C10.6 1.8 9.7 2.3 9 3.1C8.3 3.8 7.8 4.7 7.5 5.7C6.5 5.9 5.6 6.4 4.9 7.1C4.2 7.8 3.6 8.7 3.4 9.7C3.1 10.7 3.1 11.7 3.4 12.7C3.6 13.7 4.1 14.6 4.8 15.3C4.5 16.3 4.5 17.4 4.8 18.4C5.1 19.4 5.8 20.3 6.7 20.9C7.6 21.5 8.7 21.8 9.7 21.7C10.4 22.5 11.3 23.1 12.3 23.4C13.3 23.7 14.4 23.7 15.4 23.5C16.4 23.2 17.3 22.7 18 21.9C18.7 21.2 19.2 20.3 19.5 19.3C20.5 19.1 21.4 18.6 22.1 17.9C22.8 17.2 23.4 16.3 23.6 15.3C23.9 14.3 23.9 13.3 23.6 12.3C23.4 11.3 22.9 10.4 22.2 9.7L22.3 9.6Z" fill="#10A37F"/>
+                                </svg>
+                            </div>
+                            <span class="halo-label">ChatGPT</span>
+                        </div>
+                        <div class="halo-tool" style="--pos: 4">
+                            <div class="halo-icon claude-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <g transform="translate(12 12)">
+                                        <path d="M 0,-8 L -1.5,-3 L -6,-3 L -2.5,0 L -3.5,5 L 0,2.5 L 3.5,5 L 2.5,0 L 6,-3 L 1.5,-3 Z" fill="#ffffff"/>
+                                    </g>
+                                </svg>
+                            </div>
+                            <span class="halo-label">Claude</span>
+                        </div>
+                        <div class="halo-tool" style="--pos: 5">
+                            <div class="halo-icon ps-icon">
+                                <span class="icon-letters">Ps</span>
+                            </div>
+                            <span class="halo-label">Photoshop</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Center portrait -->
+                    <div class="portrait-frame">
+                        <div class="portrait-glow"></div>
+                        <div class="portrait">
+                            <!-- Replace with: <img src="portrait.png" alt="Nur Nasim"> -->
+                            <img src="portrait.png" alt="Nur Nasim">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <div class="section-container">
+            <div class="section-label">
+                <span class="label-line"></span>
+                <span>01 / The Story</span>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-heading">
+                    <h2 class="section-headline reveal">
+                        Started at <span class="serif italic highlight">14</span>.
+                        <br>
+                        Still <span class="gradient-text">building</span>.
+                    </h2>
+                </div>
+                <div class="about-content">
+                    <p class="reveal lead">
+                        I started my first company in Class 9 — a gift e-commerce brand called <strong>Gifty</strong>, co-founded with a few friends and a lot of ambition. That was 2021. Since then, I haven't stopped building.
+                    </p>
+                    <p class="reveal">
+                        From launching an SME digitization agency, to designing for international brands, to leading marketing at <strong>Divinely</strong> — every step has been about one thing: solving real problems with creative thinking and sharp execution.
+                    </p>
+                    <p class="reveal">
+                        Today, I'm a student at the <strong>University of Dhaka</strong> studying Mass Communication and Journalism, while running marketing for Divinely and consulting with creators and founders who want to grow smarter, not just harder.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card reveal">
+                    <div class="stat-number"><span class="counter" data-target="4">0</span><span class="stat-plus">+</span></div>
+                    <div class="stat-label">Years in the game</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-card reveal">
+                    <div class="stat-number"><span class="counter" data-target="20">0</span><span class="stat-plus">+</span></div>
+                    <div class="stat-label">Brands served</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-card reveal">
+                    <div class="stat-number"><span class="counter" data-target="3">0</span></div>
+                    <div class="stat-label">Companies co-founded</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERTISE SECTION -->
+    <section class="expertise" id="expertise">
+        <div class="section-container">
+            <div class="section-label">
+                <span class="label-line"></span>
+                <span>02 / Expertise</span>
+            </div>
+            
+            <div class="expertise-header">
+                <h2 class="section-headline reveal">
+                    Three skills. <br>
+                    <span class="serif italic gradient-text">One system.</span>
+                </h2>
+                <p class="section-intro reveal">
+                    I don't do bits and pieces. I build brands end-to-end.
+                </p>
+            </div>
+            
+            <div class="expertise-grid">
+                <article class="expertise-card reveal">
+                    <div class="card-header">
+                        <span class="card-index">01</span>
+                        <div class="card-icon">
+                            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="6" y="6" width="36" height="36" rx="4" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="16" cy="16" r="3" fill="currentColor"/>
+                                <path d="M6 30L18 20L28 28L42 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M28 28L36 36" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="card-title">Graphic Design</h3>
+                    <p class="card-tagline"><span class="serif italic">Visuals that stop the scroll.</span></p>
+                    <p class="card-body">
+                        From thumbnails that hit 1M+ views to brand identities that actually mean something — I design with intention. Every pixel has a purpose.
+                    </p>
+                    <div class="card-tags">
+                        <span>Brand Identity</span>
+                        <span>Thumbnails</span>
+                        <span>Social Creatives</span>
+                        <span>Ad Design</span>
+                    </div>
+                    <div class="card-arrow">
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                </article>
+                
+                <article class="expertise-card featured reveal">
+                    <div class="card-header">
+                        <span class="card-index">02</span>
+                        <div class="card-icon">
+                            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6 42L6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M6 42L42 42" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M12 32L20 22L28 28L40 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M32 12L40 12L40 20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="card-title">Digital Marketing &amp; Strategy</h3>
+                    <p class="card-tagline"><span class="serif italic">Strategy first. Always.</span></p>
+                    <p class="card-body">
+                        Running paid ads is easy. Running them profitably is the hard part. I build full-funnel marketing systems — from positioning to performance — that drive real business outcomes.
+                    </p>
+                    <div class="card-tags">
+                        <span>Meta Ads</span>
+                        <span>Content Strategy</span>
+                        <span>Funnel Building</span>
+                        <span>Brand Positioning</span>
+                    </div>
+                    <div class="card-arrow">
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                </article>
+                
+                <article class="expertise-card reveal">
+                    <div class="card-header">
+                        <span class="card-index">03</span>
+                        <div class="card-icon">
+                            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M24 4L28 16L40 20L28 24L24 36L20 24L8 20L20 16L24 4Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                                <circle cx="38" cy="36" r="3" fill="currentColor"/>
+                                <circle cx="10" cy="38" r="2" fill="currentColor"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="card-title">AI Specialist</h3>
+                    <p class="card-tagline"><span class="serif italic">Not just using AI. Mastering it.</span></p>
+                    <p class="card-body">
+                        AI isn't a trend for me — it's my edge. I build creative workflows, automation systems, and content engines using the best of Claude, Gemini, and the modern AI stack to help brands move 10x faster.
+                    </p>
+                    <div class="card-tags">
+                        <span>Prompt Engineering</span>
+                        <span>AI Workflows</span>
+                        <span>Creative Automation</span>
+                        <span>Content Systems</span>
+                    </div>
+                    <div class="card-arrow">
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- TIMELINE / JOURNEY SECTION -->
+    <section class="journey" id="journey">
+        <div class="section-container">
+            <div class="section-label">
+                <span class="label-line"></span>
+                <span>03 / The Journey</span>
+            </div>
+            
+            <div class="journey-header">
+                <h2 class="section-headline reveal">
+                    From <span class="serif italic">Class 9</span> to <br>
+                    <span class="gradient-text">Head of Marketing</span>.
+                </h2>
+                <p class="section-intro reveal">
+                    Every year has been a new chapter. Here's the map.
+                </p>
+            </div>
+            
+            <!-- Alternating zigzag timeline -->
+            <div class="timeline-v2">
+                <div class="timeline-spine">
+                    <div class="timeline-spine-progress"></div>
+                </div>
+                
+                <!-- 2021 - Left -->
+                <div class="timeline-entry left reveal">
+                    <div class="timeline-node">
+                        <div class="node-dot"></div>
+                        <div class="node-year">2021</div>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="card-chip">
+                            <span class="chip-dot"></span>
+                            <span>The Beginning</span>
+                        </div>
+                        <h3>Where it all started.</h3>
+                        <p>Co-founded <strong>Gifty</strong>, a gift-focused e-commerce brand, while in Class 9. Launched <strong>Converter</strong>, an agency helping offline SMEs move online. Started a local delivery platform on the side. First taste of what it means to build from zero.</p>
+                        <div class="card-meta">
+                            <span>3 ventures</span>
+                            <span class="meta-dot">·</span>
+                            <span>Age 14</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 2022 - Right -->
+                <div class="timeline-entry right reveal">
+                    <div class="timeline-node">
+                        <div class="node-dot"></div>
+                        <div class="node-year">2022</div>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="card-chip">
+                            <span class="chip-dot"></span>
+                            <span>Going Pro</span>
+                        </div>
+                        <h3>Going pro.</h3>
+                        <p>Joined <strong>Infinetty Digital</strong> as a Graphic Designer. Leveled up my craft, learned how real agencies operate, and started taking design seriously as a profession.</p>
+                        <div class="card-meta">
+                            <span>First agency role</span>
+                            <span class="meta-dot">·</span>
+                            <span>Infinetty Digital</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 2022-2024 - Left -->
+                <div class="timeline-entry left reveal">
+                    <div class="timeline-node">
+                        <div class="node-dot"></div>
+                        <div class="node-year">2022 — 2024</div>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="card-chip">
+                            <span class="chip-dot"></span>
+                            <span>Global Reach</span>
+                        </div>
+                        <h3>Global clients. Big brands.</h3>
+                        <p>Worked freelance and on international projects — design, strategy, and content for brands like <strong>lemonicious.net</strong>, <strong>sonalibioplastics.com</strong>, and <strong>sportsgamersonline.com</strong>. Designed thumbnails and branding for top Bangladeshi creators like <strong>Asaduzzaman Joy</strong>, <strong>Pro With Shadhin</strong>, and <strong>Badal Sayeed</strong>. Joined <strong>Crossroad Initiative</strong> as a designer.</p>
+                        <div class="card-meta">
+                            <span>International brands</span>
+                            <span class="meta-dot">·</span>
+                            <span>Top creators</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 2024 - Right -->
+                <div class="timeline-entry right reveal">
+                    <div class="timeline-node">
+                        <div class="node-dot"></div>
+                        <div class="node-year">2024</div>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="card-chip">
+                            <span class="chip-dot"></span>
+                            <span>Building My Own</span>
+                        </div>
+                        <h3>Building something of my own.</h3>
+                        <p>Launched <strong>Life School</strong>, an after-school program for kids — got an overwhelming response from parents and communities. Joined <strong>Connekt Studio</strong> (multinational) as Designer and Marketing Intern. Stepped back briefly to focus on HSC exams.</p>
+                        <div class="card-meta">
+                            <span>Life School launched</span>
+                            <span class="meta-dot">·</span>
+                            <span>HSC: GPA 5.00</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Now - Center highlight -->
+                <div class="timeline-entry left current reveal">
+                    <div class="timeline-node">
+                        <div class="node-dot pulsing"></div>
+                        <div class="node-year current-year">Now</div>
+                    </div>
+                    <div class="timeline-card featured">
+                        <div class="card-chip active">
+                            <span class="chip-dot live"></span>
+                            <span>Current Chapter</span>
+                        </div>
+                        <h3>Head of Marketing at Divinely.</h3>
+                        <p>Leading marketing strategy, brand, and growth at <strong>Divinely</strong>. Consulting with creators and founders. Studying at the University of Dhaka. Building what's next.</p>
+                        <div class="card-meta">
+                            <span>Divinely</span>
+                            <span class="meta-dot">·</span>
+                            <span>University of Dhaka</span>
+                            <span class="meta-dot">·</span>
+                            <span>Consulting</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONNECT SECTION -->
+    <section class="connect" id="connect">
+        <div class="section-container">
+            <div class="section-label">
+                <span class="label-line"></span>
+                <span>04 / Let's Talk</span>
+            </div>
+            
+            <div class="connect-header">
+                <h2 class="section-headline reveal">
+                    Got an idea? <br>
+                    Let's <span class="serif italic gradient-text">make it real</span>.
+                </h2>
+                <p class="section-intro reveal">
+                    Whether you're a creator looking to level up your brand, a founder building the next big thing, or a business ready to scale — I'd love to hear what you're working on.
+                </p>
+                <p class="section-intro reveal subtle">
+                    Pick a time that works for you. No pitch. Just a real conversation.
+                </p>
+            </div>
+            
+            <div class="connect-grid">
+                <div class="calendar-card reveal">
+                    <div class="card-top">
+                        <div>
+                            <h3>Book a 30-minute meeting</h3>
+                            <div class="availability-dot">
+                                <span class="pulse-dot green"></span>
+                                <span>Usually replies within 24 hours</span>
+                            </div>
+                        </div>
+                        <div class="card-top-icon">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="3" y="5" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                                <path d="M3 9H21" stroke="currentColor" stroke-width="1.5"/>
+                                <path d="M8 3V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                <path d="M16 3V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    
+                    <div class="calendar-embed">
+                        <div class="calendar-placeholder">
+                            <div class="placeholder-icon">
+                                <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="8" y="14" width="48" height="42" rx="4" stroke="currentColor" stroke-width="1.5"/>
+                                    <path d="M8 24H56" stroke="currentColor" stroke-width="1.5"/>
+                                    <path d="M20 8V18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                    <path d="M44 8V18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                    <circle cx="20" cy="34" r="1.5" fill="currentColor"/>
+                                    <circle cx="32" cy="34" r="1.5" fill="currentColor"/>
+                                    <circle cx="44" cy="34" r="1.5" fill="currentColor"/>
+                                    <circle cx="20" cy="44" r="1.5" fill="currentColor"/>
+                                    <circle cx="32" cy="44" r="1.5" fill="#3B82F6"/>
+                                </svg>
+                            </div>
+                            <p class="placeholder-title">Google Calendar booking will appear here</p>
+                            <p class="placeholder-subtitle">Click below to open the scheduling page</p>
+                            <a href="#" class="btn-primary" id="open-calendar">
+                                <span>Open Calendar</span>
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-card reveal">
+                    <h3>Or reach me directly</h3>
+                    <p class="contact-subtitle">Prefer email or social? No problem.</p>
+                    
+                    <a href="mailto:hello@nurnasim.com" class="contact-link">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                                <path d="M3 7L12 13L21 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="contact-text">
+                            <span class="contact-label">Email</span>
+                            <span class="contact-value">hello@nurnasim.com</span>
+                        </div>
+                        <svg class="contact-arrow" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    
+                    <a href="https://www.facebook.com/nurnasim1108/" target="_blank" rel="noopener" class="contact-link">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M18 2H15C13.6739 2 12.4021 2.52678 11.4645 3.46447C10.5268 4.40215 10 5.67392 10 7V10H7V14H10V22H14V14H17L18 10H14V7C14 6.73478 14.1054 6.48043 14.2929 6.29289C14.4804 6.10536 14.7348 6 15 6H18V2Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="contact-text">
+                            <span class="contact-label">Facebook</span>
+                            <span class="contact-value">@nurnasim1108</span>
+                        </div>
+                        <svg class="contact-arrow" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    
+                    <div class="location-tag">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 22C12 22 4 16 4 10C4 7.87827 4.84285 5.84344 6.34315 4.34315C7.84344 2.84285 9.87827 2 12 2C14.1217 2 16.1566 2.84285 17.6569 4.34315C19.1571 5.84344 20 7.87827 20 10C20 16 12 22 12 22Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                        <span>Based in Dhaka, Bangladesh</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <span class="logo-mark">
+                            <span class="dot-1"></span>
+                            <span class="dot-2"></span>
+                            <span class="dot-3"></span>
+                        </span>
+                        <span class="logo-text">nur nasim</span>
+                    </a>
+                    <p>AI Specialist · Creative Consultant · Marketer</p>
+                </div>
+                
+                <div class="footer-cta">
+                    <p class="serif italic footer-question">Ready to build something?</p>
+                    <a href="#connect" class="btn-primary">
+                        <span>Let's talk</span>
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">© 2026 Nur Nasim. Built with intention.</p>
+                <div class="footer-links">
+                    <a href="mailto:hello@nurnasim.com">hello@nurnasim.com</a>
+                    <span class="divider">·</span>
+                    <a href="https://www.facebook.com/nurnasim1108/" target="_blank" rel="noopener">Facebook</a>
+                    <span class="divider">·</span>
+                    <a href="#" class="back-to-top">Back to top ↑</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
